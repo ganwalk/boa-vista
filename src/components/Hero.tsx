@@ -5,7 +5,6 @@ import type { Loja } from "@/content/lojas";
 import { site } from "@/content/site";
 import { irPara } from "@/lib/irPara";
 import { Facade } from "./Facade";
-import { Lockup } from "./Lockup";
 
 const INTERVALO = 3400; // tempo de cada loja no revezamento (ms)
 
@@ -26,12 +25,31 @@ export function Hero({ lojas }: { lojas: Loja[] }) {
   const [foco, setFoco] = useState<Loja | "entrada" | null>(null);
   const [destaque, setDestaque] = useState<number | null>(null);
   const [entrando, setEntrando] = useState(false);
+  // A fachada só começa a se desenhar quando a seção aparece (ela vem depois da abertura).
+  const [visto, setVisto] = useState(false);
   const secao = useRef<HTMLElement>(null);
 
   // As lojas se revezam sozinhas, no desktop e no celular, a partir do fim do desenho.
   // O hover numa arcada só sobrepõe o que aparece; o revezamento continua por trás.
   // Pausa com a aba escondida ou com a hero fora da tela; parado com movimento reduzido.
   useEffect(() => {
+    const el = secao.current;
+    if (!el) return;
+    const io = new IntersectionObserver(
+      ([e]) => {
+        if (e.isIntersecting) {
+          setVisto(true);
+          io.disconnect();
+        }
+      },
+      { threshold: 0.35 },
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
+
+  useEffect(() => {
+    if (!visto) return;
     const reduz = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     let visivel = true;
     const io = new IntersectionObserver(([e]) => {
@@ -54,7 +72,7 @@ export function Hero({ lojas }: { lojas: Loja[] }) {
       clearInterval(intervalo);
       io.disconnect();
     };
-  }, [lojas.length]);
+  }, [lojas.length, visto]);
 
   const entrar = () => {
     setEntrando(true);
@@ -76,9 +94,13 @@ export function Hero({ lojas }: { lojas: Loja[] }) {
           : null;
 
   return (
-    <section ref={secao} className="hero" data-entrando={entrando}>
-      <h1 className="sr-only">{site.nome}</h1>
-      <Lockup className="hero-lockup" />
+    <section
+      ref={secao}
+      className="hero"
+      data-entrando={entrando}
+      data-visto={visto}
+      aria-label="Fachada e lojas"
+    >
 
       <div className="hero-fachada">
         <Facade

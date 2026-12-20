@@ -127,3 +127,11 @@ Conferida item por item contra a placa de obra:
 
 - O texto institucional do manual voltou para a seção "O Pátio", sem edição, a pedido da cliente. A auditoria no-ai-slop (seção 1) continua valendo como observação, mas a decisão foi manter o texto aprovado.
 - Uma única perspectiva da apresentação foi mantida: a fachada frontal ao entardecer, recortada para tirar o carro e o excesso de asfalto, sem pessoas. Legenda: "Perspectiva ilustrativa da fachada, sujeita a alterações durante a obra."
+
+## 9. Abertura com perspectivas (pedido da cliente)
+
+- A cliente achou a abertura com o desenho de linha "fria" e pediu uma imagem do projeto que mostre o Pátio como lugar de passeio e de estar, não só de compras.
+- A página agora abre com quatro perspectivas da apresentação da ARL (calçada com pessoas, acesso com jardim, varanda com mesas, varanda com vista para a mata), em tela cheia, trocando a cada 6,5 s com transição lenta. Logo, a frase "O luxo de viver sem pressa." e "Em breve" vêm do outdoor que ela fez. Aviso "Imagens ilustrativas" no canto.
+- Pela no-red-flags, carrossel automático é um sinal de alerta; mantido a pedido da cliente, com controles para escolher a imagem (a escolha para o revezamento), pausa com a aba escondida e imagem fixa com movimento reduzido.
+- O desenho de linha da fachada, com o revezamento das lojas, virou a segunda seção e se desenha quando entra na tela.
+- Texto provisório até a cliente mandar o definitivo: "entre o Alphaville e os Jardins" no resumo e no título de "O Pátio", no lugar de "condomínios Jardins".

@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { Contato } from "@/components/Contato";
+import { Abertura } from "@/components/Abertura";
 import { Hero } from "@/components/Hero";
 import { Indice } from "@/components/Indice";
 import { Projeto } from "@/components/Projeto";
@@ -12,6 +13,7 @@ export default function Home() {
 
   return (
     <>
+      <Abertura />
       <Hero lojas={lojas} />
       <Vitrines lojas={lojas} />
       <Indice lojas={lojas} />
@@ -20,7 +22,7 @@ export default function Home() {
           um sobre o dia a dia e outro sobre o projeto. */}
       <section id="o-patio" className="patio" aria-labelledby="patio-titulo">
         <h2 id="patio-titulo" className="patio-frase">
-          Um pátio no meio dos condomínios Jardins.
+          Entre o Alphaville e os Jardins.
         </h2>
         {/* Texto aprovado pela cliente, mantido como enviado. */}
         <p className="patio-texto">

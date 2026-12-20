@@ -6,7 +6,7 @@ export const site = {
   cidade: "Goiânia",
   // Frase curta usada no topo e no <meta description>.
   resumo:
-    "Galeria de lojas, serviços e gastronomia em Goiânia, ao lado dos condomínios Jardins.",
+    "Galeria de lojas, serviços e gastronomia entre o Alphaville e os Jardins, em Goiânia.",
   status: "Em obra",
   // Ex.: "Abertura prevista para o segundo semestre de 2027". Vazio = não aparece.
   abertura: "",

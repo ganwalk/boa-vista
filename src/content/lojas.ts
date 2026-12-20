@@ -156,7 +156,7 @@ export const lojas: Loja[] = [
     categoria: "Floricultura",
     local: "Térreo, voltada para a rua",
     descricao:
-      "Flores de corte que chegam de Holambra às terças e sextas. Os arranjos são montados na hora e entregues nos condomínios Jardins no mesmo dia.",
+      "Flores de corte que chegam de Holambra às terças e sextas. Os arranjos são montados na hora e entregues no Alphaville e nos Jardins no mesmo dia.",
     horario: "Seg a sáb, 8h às 19h. Dom, 8h às 12h",
     instagram: "flordebaru",
     telefone: "(62) 99177-5063",
